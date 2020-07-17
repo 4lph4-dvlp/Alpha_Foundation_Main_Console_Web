@@ -1,0 +1,91 @@
+In the main console of the Alpha Foundation, users can create other documents, including AC documents, Request documents, Delete documents, and Inquiry documents. Below is a format for creating documents for each category.
+* Non-formatted articles will be deleted.
+The content in *[ ] is different for each situation, so please remove the [ ] sign and fill out only the contents when you actually write it.
+
+-AC Documents-
+
+File name: ac-[four-digit number]_[AC name].txt
+
+*Inside the document->
+
+Serial Code: AC-[Four Digits]
+Title: [AC Name]
+Rating: [AC Risk Rating]
+Author: [Creator Name]
+
+Description:
+[Document contents. Please write as much as possible about AC.]
+
+Additional Description:
+[In addition to the Description, please include the recording file, interview details, AC words, etc. This is an optional item that is not required to enter.]
+
+*When producing the AC serial code, please add 1 to the last number of the foundation's AC documents. For example, if the Foundation's main console's last AC document is AC-0001, then when you create a new document, make it AC-0002.
+
+*There are A, B, C, D, and E grades of AC. Please mark each grade as objectively as possible according to the scale.
+A: A system that is so powerful that it cannot be managed.
+B: A family body with a difficult but powerful ability to manage but barely manage.
+C: Most of the systems are present, so far too many systems with an understanding of more than 70% of the systems.
+a self-managing system
+D: A very easy-to-manage system
+E: Systems that no longer need to be managed because they can already be implemented with current technology.
+
+*Enter the author's name freely, but use a different name than the author of the past. If your own name is stolen, you can take action by creating a document requesting deletion of the document.
+
+-Request documents-
+
+filename: r-[five digit number].txt
+
+*Inside the document->
+
+Serial Code: R-[Five Digits]
+Author: [Creator Name]
+
+Request content:
+[Request content is a hypothetical request. Example: Using AC-0004 to erase the memory of Korea Digital Media High School 2-5 students on July 13, 2020. Write down as much as you can, but write a sentence with one line summary as above, leaving a space on the last line.]
+
+*Feel free to write the author's name, but use a different name than the previous one. If your own name is stolen, you can take action by creating a document requesting deletion of the document.
+
+*An answer to the content of the request document should be completed as follows.
+
+-Request Answer Document-
+
+File name: ra-[number of request document to reply to].txt
+
+*Inside the document->
+
+Serial Code: RA-[number of request document to reply]
+Author: [Creator Name]
+
+Request Answers:
+[In the case of a request document with a specific person's name mentioned or someone else's personal information written on it, write "Cancel Request for Violation of Document Creation Criteria" and use the delete request document to delete the document. The rest of the normal documents may also be subject to cancellation at their discretion, but there must be a clear and clear reason, and if one author cancels too many request response documents, the user may impose a restriction on writing later. Answer to complete the situation as detailed as possible]
+
+*The author of the request document cannot create a request response document for his request document.
+
+-Delete request document-
+
+File name: d-[Five-digit number].txt
+
+*Inside the document->
+
+Serial Code: D-[Five Digits]
+Author: [Creator Name]
+Deletion request file: [File name (up to.txt) requesting deletion]
+
+Delete request:
+[Request to delete a document that mentions the real name of a person, the actual location, and the personal information of another person, or the text that crosses the line, or steals the author's name of another user, and then makes the reason for the deletion as detailed as possible. The reason for stealing the author's name is deleted after checking personal information.]
+
+*Only Alpha can delete this, which will be uploaded to file name DA- [number of delete request document].txt after confirmation.
+
+-Question documents-
+
+File name: q-[Five-digit number].txt
+
+*Inside the document->
+
+Serial Code: Q-[Five Digits]
+Author: [Creator Name]
+
+Questions:
+[Write down as detailed as possible questions and requests regarding the site.]
+
+*Only Alpha can answer, which will be uploaded to file name QA- [number of question document].txt after confirmation.
